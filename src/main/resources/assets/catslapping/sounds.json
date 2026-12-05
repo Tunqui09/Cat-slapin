@@ -1,0 +1,8 @@
+{
+  "slapping_music": {
+    "category": "master",
+    "sounds": [
+      { "name": "slapping_music", "stream": true }
+    ]
+  }
+}

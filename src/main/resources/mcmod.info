@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "catslapping",
+    "name": "Cat Slapping",
+    "description": "Punch, mine or fight and turn into a slapping animal (with music!).\nAuthor: Tunqui_09\nFormerly Cat Mining. Based on the mod Cat Mining (Cat Miner Javay)",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["Tunqui_09"],
+    "credits": "Based on the mod Cat Mining (Cat Miner Javay)",
+    "logoFile": "icon.png",
+    "screenshots": [],
+    "dependencies": []
+  }
+]

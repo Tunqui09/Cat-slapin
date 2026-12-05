@@ -1,0 +1,11 @@
+{
+  "cats": [
+    { "id": "calico",  "name": "Calico Cat",  "frames": 137, "front": "cat_calico.png",  "back": "cat_calico_back.png" },
+    { "id": "black",   "name": "Black Cat",   "frames": 129, "front": "cat_black.png",   "back": "cat_black_back.png" },
+    { "id": "grey",    "name": "Grey Cat",    "frames": 133, "front": "cat_grey.png",    "back": "cat_grey_back.png" },
+    { "id": "suit",    "name": "Tuxedo Cat",  "frames": 133, "front": "cat_suit.png",    "back": "cat_suit_back.png" },
+    { "id": "spotted", "name": "Spotted Cat", "frames": 134, "front": "cat_spotted.png", "back": "cat_spotted_back.png" },
+    { "id": "dog",     "name": "Orange Dog",  "frames": 130, "front": "dog_orange.png",  "back": "dog_orange_back.png" },
+    { "id": "rat",     "name": "Grey Rat",    "frames": 135, "front": "rat_grey.png",    "back": "rat_grey_back.png" }
+  ]
+}
